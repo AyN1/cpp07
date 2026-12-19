@@ -10,7 +10,6 @@ void show( Array<int> const & arr ) {
 	std::cout << arr[0] << std::endl;
 }
 
-
 int main(int, char**)
 {
     {
@@ -59,7 +58,7 @@ int main(int, char**)
         {
             numbers[i] = rand();
         }
-        delete [] mirror;//
+        delete [] mirror;
     }
 
 	Array<int> a;
