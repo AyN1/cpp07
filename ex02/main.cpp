@@ -1,5 +1,5 @@
 #include <iostream>
-#include <Array.hpp>
+#include "Array.hpp"
 #include <cstdlib>
 #include <ctime>
 #include <string>
@@ -103,7 +103,8 @@ int main(int, char**)
 	y[0] = 999;
 	std::cout << "x.size = " << x.size() << std::endl;
 	std::cout << "x[0] = " << x[0] << " y[0] = " << y[0] << std::endl;
-	x = x;
+    Array<int> & ref = x;
+	x = ref;
 	std::cout << "x[1] = " << x[1] << std::endl;
 
     std::cout << "--- copy constructor ---" << std::endl;
