@@ -1,0 +1,17 @@
+# Build
+*.o
+/ex00/whatever
+/ex01/iter
+/ex02/array_test
+
+# Debug
+*.dSYM/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Subject
+*.pdf
