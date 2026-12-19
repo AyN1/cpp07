@@ -18,10 +18,12 @@ Array<T> & Array<T>::operator=(const Array<T> &other)
 {
 	if (this != &other)
 	{
-		delete [] _elements;
-		_elements = new T[other._size];
+		T *temp = new T[other._size];
+
 		for (unsigned int i = 0; i < other._size; i++)
-			_elements[i] = other._elements[i];
+			temp[i] = other._elements[i];
+		delete [] _elements;
+		_elements = temp;
 		_size = other._size;
 	}
 	return *this;
